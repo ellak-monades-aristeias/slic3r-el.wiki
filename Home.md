@@ -58,7 +58,7 @@ Slic3r [![Build Status](https://travis-ci.org/alexrj/Slic3r.png?branch=master)](
 
 ```
 $ git clone https://github.com/ellak-monades-aristeias/slic3r-el.git
-$ cd Slic3r-el
+$ cd slic3r-el
 $ perl Build.PL --sudo
 $ perl Build.PL --sudo --gui
 $ ./slic3r.pl
