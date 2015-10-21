@@ -57,7 +57,7 @@ Slic3r [![Build Status](https://travis-ci.org/alexrj/Slic3r.png?branch=master)](
 [slic3r.org](http://slic3r.org/download) για περισσότερες λεπτομέρειες):
 
 ```
-$ git clone https://github.com/alexrj/Slic3r.git
+$ git clone https://github.com/ellak-monades-aristeias/slic3r-el.git
 $ cd Slic3r
 $ perl Build.PL --sudo
 $ perl Build.PL --sudo --gui
