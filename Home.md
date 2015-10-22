@@ -1,4 +1,4 @@
-Slic3r [![Build Status](https://travis-ci.org/alexrj/Slic3r.png?branch=master)](https://travis-ci.org/alexrj/Slic3r)
+Slic3r
 ======
 
 Το Slic3r παίρνει αρχεία 3D μοντέλων (STL, OBJ, AMF) και τα μετατρέπει 
@@ -62,6 +62,14 @@ $ cd slic3r-el
 $ perl Build.PL --sudo
 $ perl Build.PL --sudo --gui
 $ ./slic3r.pl
+```
+
+**Για τους χρήστες Linux**
+
+Αν αντιμετωπίσετε δυσκολίες στην εγκατάσταση μπορείτε να εγκαταστήσετε τις απαραίτητες βιβλιοθήκες με την εντολή:
+
+```
+sudo apt-get install cpanminus libencode-locale-perl libextutils-parsexs-perl perl-modules perl-base libmath-planepath-perl libmodule-build-withxspp-perl libmoo-perl libio-stringy-perl libclass-xsaccessor-perl libxml-sax-expatxs-perl libclass-accessor-perl libwx-perl libopengl-perl libglu1-mesa-dev mesa-common-dev libglu1-mesa-dev libdata-uuid-perl libcrypt-cbc-perl libmodule-build-tiny-perl libextutils-helpers-perl libio-socket-portstate-perl libextutils-installpaths-perl libmodule-runtime-perl libtest-fatal-perl librole-tiny-perl libtry-tiny-perl
 ```
 
 ### Μπορώ να βοηθήσω;
