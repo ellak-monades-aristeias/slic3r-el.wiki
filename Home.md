@@ -72,6 +72,12 @@ $ ./slic3r.pl
 sudo apt-get install build-essential cpanminus libencode-locale-perl libextutils-parsexs-perl perl-modules perl-base libmath-planepath-perl libmodule-build-withxspp-perl libmoo-perl libio-stringy-perl libclass-xsaccessor-perl libxml-sax-expatxs-perl libclass-accessor-perl libwx-perl libopengl-perl libglu1-mesa-dev mesa-common-dev libglu1-mesa-dev libdata-uuid-perl libcrypt-cbc-perl libmodule-build-tiny-perl libextutils-helpers-perl libio-socket-portstate-perl libextutils-installpaths-perl libmodule-runtime-perl libtest-fatal-perl librole-tiny-perl libtry-tiny-perl
 ```
 
+### Bίντεο Εγκατάστασης
+[![IMAGE Εγκατάσταση Προγράμματος Slic3r](http://img.youtube.com/vi/yCuv4Pp4nb0/0.jpg)](http://www.youtube.com/watch?v=yCuv4Pp4nb0)
+
+### Bίντεο Χρήσης
+[![IMAGE Εγκατάσταση Προγράμματος Slic3r](http://img.youtube.com/vi/Xh1i8l-QhZY/0.jpg)](http://www.youtube.com/watch?v=Xh1i8l-QhZY)
+
 ### Μπορώ να βοηθήσω;
 
 Φυσικά! Στείλτε μου στο aar@cpan.org. Μπορείτε επίσης να με βρείτε στο #reprap 
